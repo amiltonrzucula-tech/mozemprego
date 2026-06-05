@@ -1,0 +1,62 @@
+const colors = {
+  light: {
+    text: "#0f172a",
+    tint: "#0ea5e9",
+    background: "#f8fafc",
+    foreground: "#0f172a",
+    card: "#ffffff",
+    cardForeground: "#0f172a",
+    primary: "#0ea5e9",
+    primaryForeground: "#ffffff",
+    secondary: "#f1f5f9",
+    secondaryForeground: "#334155",
+    muted: "#f1f5f9",
+    mutedForeground: "#64748b",
+    accent: "#e0f2fe",
+    accentForeground: "#0369a1",
+    destructive: "#ef4444",
+    destructiveForeground: "#ffffff",
+    border: "#e2e8f0",
+    input: "#e2e8f0",
+    success: "#22c55e",
+    successForeground: "#ffffff",
+    warning: "#f59e0b",
+    warningForeground: "#ffffff",
+    info: "#3b82f6",
+    infoForeground: "#ffffff",
+  },
+
+  dark: {
+    text: "#f1f5f9",
+    tint: "#38bdf8",
+    background: "#0f172a",
+    foreground: "#f1f5f9",
+    card: "#1e293b",
+    cardForeground: "#f1f5f9",
+    primary: "#38bdf8",
+    primaryForeground: "#0f172a",
+    secondary: "#1e293b",
+    secondaryForeground: "#94a3b8",
+    muted: "#1e293b",
+    mutedForeground: "#94a3b8",
+    accent: "#0c4a6e",
+    accentForeground: "#7dd3fc",
+    destructive: "#f87171",
+    destructiveForeground: "#ffffff",
+    border: "#334155",
+    input: "#334155",
+    success: "#4ade80",
+    successForeground: "#052e16",
+    warning: "#fbbf24",
+    warningForeground: "#451a03",
+    info: "#60a5fa",
+    infoForeground: "#1e3a5f",
+  },
+
+  radius: 12,
+};
+
+export type ColorScheme = "light" | "dark";
+export type ColorTokens = typeof colors.light;
+
+export default colors;
